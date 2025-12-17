@@ -4,13 +4,12 @@ Projet web affichant les éléments du tableau périodique où chaque élement e
 
 Précision sur les formules utilisées :
 - Répartition des électrons sur les couches :
-
 - Méthode de Slater
 
 
 ## Aperçu 
 - Tableau
-- Atome
+![Atome](screenshots/atome_plomb)
 - Energie
 
 ## Fonctionalité 
