@@ -3,27 +3,29 @@
 Projet web affichant les éléments du tableau périodique où chaque élement est affichable sur selon une représentation de Rutherford-Bohr. Calcul de l'énergie entre les électrons ou lors de l'expulsion de l'électron de l'aotme.
 
 Précision sur les formules utilisées :
-- Répartition des électrons sur les couches :
 
+- Répartition des électrons sur les couches :
 - Méthode de Slater
 
+## Aperçu
 
-## Aperçu 
 - Tableau
 - Atome
 - Energie
 
-## Fonctionalité 
+## Fonctionalité
 
 - élements chimiques clicables
 - calcul du dufférentiel d'énergie entre les électrons en clicant sur les élements
 
-## Technologie 
+## Technologie
+
 - HTML
 - CSS
 - JavaScript
 
-## Hosting 
+## Hosting
+
 Firebase hosting
 
 lien : https://cv-isidore-messer.web.app/tableau_periodique/tableau_periodique.html
