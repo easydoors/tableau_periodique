@@ -1,0 +1,911 @@
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+/*******************************************
+                  Informations
+*******************************************/
+.section-title {
+    font-size: 5ch;
+}
+
+.tableau-information {
+  padding: 1rem ;
+  margin: 2rem;
+  text-align: center;
+
+  border: #000000 0.1rem solid;
+  border-radius: 1rem;
+}
+
+.tableau-instruction {
+  justify-content: center;
+}
+
+
+/*******************************************
+                 Tableau Périodique
+*******************************************/
+.periodic-table {
+  display: grid;
+  grid-template-columns: repeat(18, 3rem [col-start]);
+  grid-template-rows: repeat(10, 3rem [col-start]);
+}
+.periodic-table .element {
+  border: 0rem ;
+  text-align: center;
+  padding-top: 0.3rem;
+  font-weight: bold;
+}
+.periodic-table .element:hover {
+    border: 0.2rem solid #000000;
+    cursor: pointer;
+}
+
+
+/*******************************************
+                 TYPES COLORS
+*******************************************/
+.periodic-table .element.-reactive-nonmetal {
+  background: #fff777;
+}
+.periodic-table .element.-metalloid {
+  background: #8a9bff;
+}
+.periodic-table .element.-noble-gas {
+  background: #8cfffe;
+}
+.periodic-table .element.-alkali-metal {
+  background: #fb6767;
+}
+.periodic-table .element.-alkaline-earth-metal {
+  background: #ffb38a;
+}
+.periodic-table .element.-post-transition-metal {
+  background: #b59ddd;
+}
+.periodic-table .element.-unknown-chemical-properties {
+  background: #bbb;
+}
+.periodic-table .element.-lanthanide {
+  background: #85f9ae;
+}
+.periodic-table .element.-actinide {
+  background: #bd9179;
+}
+.periodic-table .element.-transition-metal {
+  background: #ffb9f4;
+}
+/*******************************************
+                 ELEMENTS
+*******************************************/
+.periodic-table .element.-n1 {
+  grid-column: 1/2;
+  grid-row: 1/2;
+}
+.periodic-table .element.-n2 {
+  grid-column: 18/19;
+  grid-row: 1/2;
+}
+.periodic-table .element.-n3 {
+  grid-column: 1/2;
+  grid-row: 2/3;
+}
+.periodic-table .element.-n4 {
+  grid-column: 2/3;
+  grid-row: 2/3;
+}
+.periodic-table .element.-n5 {
+  grid-column: 13/14;
+  grid-row: 2/3;
+}
+.periodic-table .element.-n6 {
+  grid-column: 14/15;
+  grid-row: 2/3;
+}
+.periodic-table .element.-n7 {
+  grid-column: 15/16;
+  grid-row: 2/3;
+}
+.periodic-table .element.-n8 {
+  grid-column: 16/17;
+  grid-row: 2/3;
+}
+.periodic-table .element.-n9 {
+  grid-column: 17/18;
+  grid-row: 2/3;
+}
+.periodic-table .element.-n10 {
+  grid-column: 18/19;
+  grid-row: 2/3;
+}
+.periodic-table .element.-n11 {
+  grid-column: 1/2;
+  grid-row: 3/4;
+}
+.periodic-table .element.-n12 {
+  grid-column: 2/3;
+  grid-row: 3/4;
+}
+.periodic-table .element.-n13 {
+  grid-column: 13/14;
+  grid-row: 3/4;
+}
+.periodic-table .element.-n14 {
+  grid-column: 14/15;
+  grid-row: 3/4;
+}
+.periodic-table .element.-n15 {
+  grid-column: 15/16;
+  grid-row: 3/4;
+}
+.periodic-table .element.-n16 {
+  grid-column: 16/17;
+  grid-row: 3/4;
+}
+.periodic-table .element.-n17 {
+  grid-column: 17/18;
+  grid-row: 3/4;
+}
+.periodic-table .element.-n18 {
+  grid-column: 18/19;
+  grid-row: 3/4;
+}
+.periodic-table .element.-n19 {
+  grid-column: 1/2;
+  grid-row: 4/5;
+}
+.periodic-table .element.-n20 {
+  grid-column: 2/3;
+  grid-row: 4/5;
+}
+.periodic-table .element.-n21 {
+  grid-column: 3/4;
+  grid-row: 4/5;
+}
+.periodic-table .element.-n22 {
+  grid-column: 4/5;
+  grid-row: 4/5;
+}
+.periodic-table .element.-n23 {
+  grid-column: 5/6;
+  grid-row: 4/5;
+}
+.periodic-table .element.-n24 {
+  grid-column: 6/7;
+  grid-row: 4/5;
+}
+.periodic-table .element.-n25 {
+  grid-column: 7/8;
+  grid-row: 4/5;
+}
+.periodic-table .element.-n26 {
+  grid-column: 8/9;
+  grid-row: 4/5;
+}
+.periodic-table .element.-n27 {
+  grid-column: 9/10;
+  grid-row: 4/5;
+}
+.periodic-table .element.-n28 {
+  grid-column: 10/11;
+  grid-row: 4/5;
+}
+.periodic-table .element.-n29 {
+  grid-column: 11/12;
+  grid-row: 4/5;
+}
+.periodic-table .element.-n30 {
+  grid-column: 12/13;
+  grid-row: 4/5;
+}
+.periodic-table .element.-n31 {
+  grid-column: 13/14;
+  grid-row: 4/5;
+}
+.periodic-table .element.-n32 {
+  grid-column: 14/15;
+  grid-row: 4/5;
+}
+.periodic-table .element.-n33 {
+  grid-column: 15/16;
+  grid-row: 4/5;
+}
+.periodic-table .element.-n34 {
+  grid-column: 16/17;
+  grid-row: 4/5;
+}
+.periodic-table .element.-n35 {
+  grid-column: 17/18;
+  grid-row: 4/5;
+}
+.periodic-table .element.-n36 {
+  grid-column: 18/19;
+  grid-row: 4/5;
+}
+.periodic-table .element.-n37 {
+  grid-column: 1/2;
+  grid-row: 5/6;
+}
+.periodic-table .element.-n38 {
+  grid-column: 2/3;
+  grid-row: 5/6;
+}
+.periodic-table .element.-n39 {
+  grid-column: 3/4;
+  grid-row: 5/6;
+}
+.periodic-table .element.-n40 {
+  grid-column: 4/5;
+  grid-row: 5/6;
+}
+.periodic-table .element.-n41 {
+  grid-column: 5/6;
+  grid-row: 5/6;
+}
+.periodic-table .element.-n42 {
+  grid-column: 6/7;
+  grid-row: 5/6;
+}
+.periodic-table .element.-n43 {
+  grid-column: 7/8;
+  grid-row: 5/6;
+}
+.periodic-table .element.-n44 {
+  grid-column: 8/9;
+  grid-row: 5/6;
+}
+.periodic-table .element.-n45 {
+  grid-column: 9/10;
+  grid-row: 5/6;
+}
+.periodic-table .element.-n46 {
+  grid-column: 10/11;
+  grid-row: 5/6;
+}
+.periodic-table .element.-n47 {
+  grid-column: 11/12;
+  grid-row: 5/6;
+}
+.periodic-table .element.-n48 {
+  grid-column: 12/13;
+  grid-row: 5/6;
+}
+.periodic-table .element.-n49 {
+  grid-column: 13/14;
+  grid-row: 5/6;
+}
+.periodic-table .element.-n50 {
+  grid-column: 14/15;
+  grid-row: 5/6;
+}
+.periodic-table .element.-n51 {
+  grid-column: 15/16;
+  grid-row: 5/6;
+}
+.periodic-table .element.-n52 {
+  grid-column: 16/17;
+  grid-row: 5/6;
+}
+.periodic-table .element.-n53 {
+  grid-column: 17/18;
+  grid-row: 5/6;
+}
+.periodic-table .element.-n54 {
+  grid-column: 18/19;
+  grid-row: 5/6;
+}
+.periodic-table .element.-n55 {
+  grid-column: 1/2;
+  grid-row: 6/7;
+}
+.periodic-table .element.-n56 {
+  grid-column: 2/3;
+  grid-row: 6/7;
+}
+.periodic-table .element.-n57 {
+  grid-column: 3/4;
+  grid-row: 6/7;
+}
+.periodic-table .element.-n72 {
+  grid-column: 4/5;
+  grid-row: 6/7;
+}
+.periodic-table .element.-n73 {
+  grid-column: 5/6;
+  grid-row: 6/7;
+}
+.periodic-table .element.-n74 {
+  grid-column: 6/7;
+  grid-row: 6/7;
+}
+.periodic-table .element.-n75 {
+  grid-column: 7/8;
+  grid-row: 6/7;
+}
+.periodic-table .element.-n76 {
+  grid-column: 8/9;
+  grid-row: 6/7;
+}
+.periodic-table .element.-n77 {
+  grid-column: 9/10;
+  grid-row: 6/7;
+}
+.periodic-table .element.-n78 {
+  grid-column: 10/11;
+  grid-row: 6/7;
+}
+.periodic-table .element.-n79 {
+  grid-column: 11/12;
+  grid-row: 6/7;
+}
+.periodic-table .element.-n80 {
+  grid-column: 12/13;
+  grid-row: 6/7;
+}
+.periodic-table .element.-n81 {
+  grid-column: 13/14;
+  grid-row: 6/7;
+}
+.periodic-table .element.-n82 {
+  grid-column: 14/15;
+  grid-row: 6/7;
+}
+.periodic-table .element.-n83 {
+  grid-column: 15/16;
+  grid-row: 6/7;
+}
+.periodic-table .element.-n84 {
+  grid-column: 16/17;
+  grid-row: 6/7;
+}
+.periodic-table .element.-n85 {
+  grid-column: 17/18;
+  grid-row: 6/7;
+}
+.periodic-table .element.-n86 {
+  grid-column: 18/19;
+  grid-row: 6/7;
+}
+.periodic-table .element.-n87 {
+  grid-column: 1/2;
+  grid-row: 7/8;
+}
+.periodic-table .element.-n88 {
+  grid-column: 2/3;
+  grid-row: 7/8;
+}
+.periodic-table .element.-n89 {
+  grid-column: 3/4;
+  grid-row: 7/8;
+}
+.periodic-table .element.-n104 {
+  grid-column: 4/5;
+  grid-row: 7/8;
+}
+.periodic-table .element.-n105 {
+  grid-column: 5/6;
+  grid-row: 7/8;
+}
+.periodic-table .element.-n106 {
+  grid-column: 6/7;
+  grid-row: 7/8;
+}
+.periodic-table .element.-n107 {
+  grid-column: 7/8;
+  grid-row: 7/8;
+}
+.periodic-table .element.-n108 {
+  grid-column: 8/9;
+  grid-row: 7/8;
+}
+.periodic-table .element.-n109 {
+  grid-column: 9/10;
+  grid-row: 7/8;
+}
+.periodic-table .element.-n110 {
+  grid-column: 10/11;
+  grid-row: 7/8;
+}
+.periodic-table .element.-n111 {
+  grid-column: 11/12;
+  grid-row: 7/8;
+}
+.periodic-table .element.-n112 {
+  grid-column: 12/13;
+  grid-row: 7/8;
+}
+.periodic-table .element.-n113 {
+  grid-column: 13/14;
+  grid-row: 7/8;
+}
+.periodic-table .element.-n114 {
+  grid-column: 14/15;
+  grid-row: 7/8;
+}
+.periodic-table .element.-n115 {
+  grid-column: 15/16;
+  grid-row: 7/8;
+}
+.periodic-table .element.-n116 {
+  grid-column: 16/17;
+  grid-row: 7/8;
+}
+.periodic-table .element.-n117 {
+  grid-column: 17/18;
+  grid-row: 7/8;
+}
+.periodic-table .element.-n118 {
+  grid-column: 18/19;
+  grid-row: 7/8;
+}
+.periodic-table .element.-n58 {
+  grid-column: 4/5;
+  grid-row: 9/10;
+}
+.periodic-table .element.-n59 {
+  grid-column: 5/6;
+  grid-row: 9/10;
+}
+.periodic-table .element.-n60 {
+  grid-column: 6/7;
+  grid-row: 9/10;
+}
+.periodic-table .element.-n61 {
+  grid-column: 7/8;
+  grid-row: 9/10;
+}
+.periodic-table .element.-n62 {
+  grid-column: 8/9;
+  grid-row: 9/10;
+}
+.periodic-table .element.-n63 {
+  grid-column: 9/10;
+  grid-row: 9/10;
+}
+.periodic-table .element.-n64 {
+  grid-column: 10/11;
+  grid-row: 9/10;
+}
+.periodic-table .element.-n65 {
+  grid-column: 11/12;
+  grid-row: 9/10;
+}
+.periodic-table .element.-n66 {
+  grid-column: 12/13;
+  grid-row: 9/10;
+}
+.periodic-table .element.-n67 {
+  grid-column: 13/14;
+  grid-row: 9/10;
+}
+.periodic-table .element.-n68 {
+  grid-column: 14/15;
+  grid-row: 9/10;
+}
+.periodic-table .element.-n69 {
+  grid-column: 15/16;
+  grid-row: 9/10;
+}
+.periodic-table .element.-n70 {
+  grid-column: 16/17;
+  grid-row: 9/10;
+}
+.periodic-table .element.-n71 {
+  grid-column: 17/18;
+  grid-row: 9/10;
+}
+.periodic-table .element.-n90 {
+  grid-column: 4/5;
+  grid-row: 10/11;
+}
+.periodic-table .element.-n91 {
+  grid-column: 5/6;
+  grid-row: 10/11;
+}
+.periodic-table .element.-n92 {
+  grid-column: 6/7;
+  grid-row: 10/11;
+}
+.periodic-table .element.-n93 {
+  grid-column: 7/8;
+  grid-row: 10/11;
+}
+.periodic-table .element.-n94 {
+  grid-column: 8/9;
+  grid-row: 10/11;
+}
+.periodic-table .element.-n95 {
+  grid-column: 9/10;
+  grid-row: 10/11;
+}
+.periodic-table .element.-n96 {
+  grid-column: 10/11;
+  grid-row: 10/11;
+}
+.periodic-table .element.-n97 {
+  grid-column: 11/12;
+  grid-row: 10/11;
+}
+.periodic-table .element.-n98 {
+  grid-column: 12/13;
+  grid-row: 10/11;
+}
+.periodic-table .element.-n99 {
+  grid-column: 13/14;
+  grid-row: 10/11;
+}
+.periodic-table .element.-n100 {
+  grid-column: 14/15;
+  grid-row: 10/11;
+}
+.periodic-table .element.-n101 {
+  grid-column: 15/16;
+  grid-row: 10/11;
+}
+.periodic-table .element.-n102 {
+  grid-column: 16/17;
+  grid-row: 10/11;
+}
+.periodic-table .element.-n103 {
+  grid-column: 17/18;
+  grid-row: 10/11;
+}
+
+/*******************************************
+                 Responsive Tableau
+*******************************************/
+
+@media (max-width: 1200px) {
+    .section-title {
+        font-size: 4ch;
+    }
+    .periodic-table {
+        grid-template-columns: repeat(18, 2.5rem);
+        grid-template-rows: repeat(10, 2.5rem);
+    }
+    .periodic-table .element {
+        font-size: 0.8rem;
+    }
+    .atom {
+        width: 400px;
+        height: 400px;
+    }
+    .nucleus {
+        width: 80px;
+        height: 80px;
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .section-title {
+        font-size: 3ch;
+        text-align: center;
+    }
+    .periodic-table {
+        grid-template-columns: repeat(18, 2rem);
+        grid-template-rows: repeat(10, 2rem);
+    }
+    .periodic-table .element {
+        font-size: 0.7rem;
+        padding-top: 0.2rem;
+    }
+    .atom {
+        width: 300px;
+        height: 300px;
+    }
+    .nucleus {
+        width: 60px;
+        height: 60px;
+        font-size: 1.5rem;
+    }
+    .atome-info {
+        font-size: medium;
+        padding: 1.5rem;
+    }
+    .atome-image {
+        height: auto;
+        min-height: 80vh;
+    }
+}
+
+@media (max-width: 480px) {
+    .section-title {
+        font-size: 2.5ch;
+    }
+    .periodic-table {
+        grid-template-columns: repeat(18, 1.5rem);
+        grid-template-rows: repeat(10, 1.5rem);
+    }
+    .periodic-table .element {
+        font-size: 0.6rem;
+    }
+    .atom {
+        width: 250px;
+        height: 250px;
+    }
+    .nucleus {
+        width: 50px;
+        height: 50px;
+        font-size: 1.2rem;
+    }
+    .atome-info {
+        font-size: small;
+        padding: 1rem;
+    }
+}
+
+/*******************************************
+                 ATOME
+*******************************************/
+.atome-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #0c0c0c;
+    width: 100%;
+  }
+
+.atome-info {
+    padding: 3rem;
+    color: white;
+    font-size: large;
+}
+
+.atome-image {
+  background: #0c0c0c;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 150vh;
+  width: 100%;
+  max-height: 90vh;
+  margin: 0;
+}
+
+.atom {
+  position: relative;
+  width: 80vw;
+  height: 80vw;
+  max-width: 90vh;
+  max-height: 90vh;
+  min-width: 200px;
+  min-height: 200px;
+}
+
+.nucleus {
+  position: absolute;
+  display: flex;
+  top: 50%;
+  left: 50%;
+  width: 100px;
+  height: 100px;
+  background: radial-gradient(circle, #ff5e00, #ff0000);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 0 40px #ff0000;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.5rem;
+  z-index: 20000 !important;
+  cursor: pointer;
+}
+
+.orbit {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  border: 1px dashed rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 10;
+  pointer-events: auto;
+  transition: border 0.2s, z-index 0s;
+}
+
+.orbit-container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  animation: spin 10s linear infinite;
+  pointer-events: none;
+}
+
+/* Arrête la rotation de la bonne orbite */
+.orbit-container.paused {
+  animation-play-state: paused !important;
+}
+
+.orbit-container.paused .orbit {
+  border: 2px solid yellow;
+}
+
+/* Bordure jaune sur les électrons de l’orbite survolée */
+.orbit-container.paused .electron {
+  border: 2px solid yellow;
+  box-sizing: border-box;
+}
+
+/* Bordure jaune sur l’électron survolé */
+.electron.highlighted {
+  border: 2px solid yellow;
+  box-sizing: border-box;
+}
+
+@keyframes spin {
+  0% { transform: translate(-50%, -50%) rotate(0deg); }
+  100% { transform: translate(-50%, -50%) rotate(360deg); }
+}
+
+.electron {
+  position: absolute;
+  width: 1rem;
+  height: 1rem;
+  background: #00ccff;
+  border-radius: 50%;
+  box-shadow: 0 0 1em #00ccff;
+  transition: border 0.2s, box-shadow 0.2s;
+  z-index: 10000;         
+  pointer-events: auto; 
+  cursor: pointer;  
+}
+
+.orbit:hover {
+  pointer-events: auto;
+  border: 3px solid yellow;
+  box-shadow: 0 0 10px yellow;
+  z-index: 9999;
+}
+
+.electron-label {
+  color: #111 !important;
+  font-size: 0.7rem;
+  font-weight: bold;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) rotate(0deg); /* <-- rotation nulle */
+  pointer-events: none;
+  text-shadow: 0 0 4px #fff, 0 0 2px #fff; /* pour contraste sur fond clair */
+  user-select: none;
+  z-index: 2;
+}
+
+/**************************************************
+                    Overlay
+****************************************************/
+/* Conteneur d'affichage plein écran */
+#atom-overlay {
+    display: none; /* caché par défaut */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.9);
+    z-index: 1000;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+/* Zone centrale avec l'atome */
+#atom-overlay .atome-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Bouton pour fermer */
+#close-atom-btn {
+    color: white;
+    font-size: 2rem;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    position: absolute;
+    top: 20px;
+    right: 30px;
+}
+
+#close-atom-btn:hover {
+    color: #fff700;
+}
+
+#electron-energy {
+  margin-top: 2rem;
+  color: white;
+  font-size: 1.2rem;
+  text-align: center;
+}
+
+#electron-color {
+  margin: 1rem auto 0 auto;
+  width: 40px;
+  height: 40px;
+  border: 2px solid #fff;
+  background: #222;
+}
+
+/**************************************************
+                Overlay Électron
+****************************************************/
+#electron-overlay {
+    display: none;
+    position: fixed;
+    top: 0; left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(10,10,10,0.97);
+    z-index: 20000;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+#electron-overlay.active {
+    display: flex;
+}
+
+#close-electron-btn {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    font-size: 2rem;
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+    z-index: 1;
+}
+
+.electron-container {
+    background: #181818;
+    border-radius: 32px;
+    box-shadow: 0 0 40px #000a, 0 0 0 2px #fff2;
+    padding: 2.5rem 2.5rem 2rem 2.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 320px;
+    max-width: 90vw;
+}
+
+#electron-energy-text {
+    color: white;
+    font-size: 1.3rem;
+    text-align: center;
+    margin-bottom: 2rem;
+    word-break: break-word;
+}
+
+#electron-color-square {
+    width: 160px;
+    height: 160px;
+    border-radius: 40px;
+    background: #fff700;
+    margin: 0 auto;
+    box-shadow: 0 0 24px #000a;
+    border: 2px solid #fff3;
+}
+
+.choose-btn {
+    margin-top: 2rem;
+    padding: 0.7rem 1.5rem;
+    font-size: 1.1rem;
+    border-radius: 1.5rem;
+    border: none;
+    background: #fff;
+    color: #222;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+.choose-btn:hover {
+    background: #ffe066;
+}
