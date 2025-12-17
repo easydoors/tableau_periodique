@@ -3,17 +3,16 @@
 Projet web affichant les éléments du tableau périodique où chaque élement est affichable sur selon une représentation de Rutherford-Bohr. Calcul de l'énergie entre les électrons ou lors de l'expulsion de l'électron de l'aotme.
 
 Précision sur les formules utilisées :
-<<<<<<< HEAD
-
-=======
->>>>>>> aeed4cc7c0c2dc210f99050d71b92be9b5567603
 - Répartition des électrons sur les couches :
-- Méthode de Slater
+![repartition_des_electrons](screenshots/repartition_des_electrons.png)
+- Méthode de Slater :
+![coef_slater](screenshots/coef_slater.png)
 
 ## Aperçu
 
 - Tableau
-![Atome](screenshots/atome_plomb)
+- Atome
+![Atome](screenshots/atome_plomb.png)
 - Energie
 
 ## Fonctionalité
